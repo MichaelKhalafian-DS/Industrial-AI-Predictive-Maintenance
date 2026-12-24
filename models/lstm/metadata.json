@@ -1,0 +1,28 @@
+{
+    "features": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current",
+        "COMP",
+        "DV_eletric",
+        "Towers",
+        "MPG",
+        "LPS",
+        "Pressure_switch",
+        "Oil_level",
+        "Caudal_impulses"
+    ],
+    "sequence_length": 60,
+    "training_stride": 6,
+    "hidden_size": 64,
+    "num_layers": 2,
+    "dense_size": 32,
+    "dropout": 0.2,
+    "threshold": 0.01785377971827984,
+    "target": "is_failure",
+    "best_epoch": 3
+}

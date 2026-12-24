@@ -1,0 +1,13 @@
+Model,Task,Event,Failure_Start,Failure_End,Detected,First_Positive_Reading,Detection_Delay_Minutes,Warning_Lead_Time_Minutes,Eligible_Readings,Detected_Readings
+Fault_XGBoost,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,False,,,,1562,0
+Fault_Weighted_XGBoost,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,True,2020-07-15 14:30:00,0.0,,1562,979
+Standard_MLP,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,False,,,,1562,0
+Weighted_MLP,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,False,,,,1562,0
+Isolation_Forest,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,True,2020-07-15 14:30:20,0.3333333333333333,,1562,1007
+Autoencoder_Optimized,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,True,2020-07-15 14:30:00,0.0,,1562,1562
+Autoencoder_Normal_99th,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,True,2020-07-15 14:34:28,4.466666666666667,,1562,253
+LSTM,Fault_Detection,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,False,,,,1562,0
+Prediction_XGBoost_0.5h,Predictive_Maintenance,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,False,,,,181,0
+Prediction_XGBoost_1h,Predictive_Maintenance,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,False,,,,363,0
+Prediction_XGBoost_3h,Predictive_Maintenance,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,False,,,,1089,0
+Prediction_XGBoost_6h,Predictive_Maintenance,F4,2020-07-15 14:30:00,2020-07-15 19:00:00,True,2020-07-15 08:30:00,,360.0,2179,1848

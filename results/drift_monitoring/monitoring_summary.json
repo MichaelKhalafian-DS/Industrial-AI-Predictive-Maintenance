@@ -1,0 +1,19 @@
+{
+    "Features_Monitored": 15,
+    "High_Drift_Features": 5,
+    "Moderate_Drift_Features": 1,
+    "Low_Drift_Features": 9,
+    "Most_Drifted_Features": [
+        "DV_pressure",
+        "Oil_temperature",
+        "Oil_level",
+        "TP2",
+        "Caudal_impulses",
+        "Motor_current"
+    ],
+    "PSI_Thresholds": {
+        "Moderate": 0.1,
+        "High": 0.25
+    },
+    "Monitoring_Status": "Drift Warning"
+}

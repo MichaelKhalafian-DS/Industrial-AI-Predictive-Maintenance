@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Large datasets
+data/raw/
+data/processed/
+data/splits/
+
+# Generated artifacts
+*.parquet
+*.npz
+*.zip
+
+# Dashboard dependencies
+!data/processed/
+data/processed/*
+!data/processed/metropt3_labeled.parquet
+!results/final_evaluation/*_predictions.parquet
+
+# Temporary files
+*.tmp
+*.log
+requirements_full.txt
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# Streamlit secrets
+.streamlit/secrets.toml

@@ -1,0 +1,32 @@
+{
+    "features": [
+        "TP2",
+        "TP3",
+        "H1",
+        "DV_pressure",
+        "Reservoirs",
+        "Oil_temperature",
+        "Motor_current",
+        "COMP",
+        "DV_eletric",
+        "Towers",
+        "MPG",
+        "LPS",
+        "Pressure_switch",
+        "Oil_level",
+        "Caudal_impulses"
+    ],
+    "architecture": [
+        15,
+        64,
+        32,
+        4,
+        32,
+        64,
+        15
+    ],
+    "normal_threshold": 0.4869976043701172,
+    "optimized_threshold": 0.008995296433568,
+    "best_epoch": 29,
+    "target": "is_failure"
+}

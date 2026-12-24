@@ -1,0 +1,9 @@
+Sensor,Total_transitions,Zero_to_one,One_to_zero
+COMP,33690,16904,16786
+DV_eletric,31289,15585,15704
+Towers,64518,32271,32247
+MPG,30855,15486,15369
+LPS,155,30,125
+Pressure_switch,23623,11811,11812
+Oil_level,15315,7648,7667
+Caudal_impulses,15285,7641,7644
